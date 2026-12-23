@@ -5,6 +5,8 @@ and is mirrored in the water. Butterflies land on it, koi drift past, and the wi
 
 It runs in any modern browser, on a phone or a computer, and is plain HTML, CSS and JavaScript: no dependencies, no build step.
 
+**[Try the live demo](https://night-garden-five.vercel.app)**
+
 ![The realistic night garden: scanned flowers in real grass beside a pond, under a dusk sky with a full moon](screenshots/realistic.jpg)
 
 ## Three looks
