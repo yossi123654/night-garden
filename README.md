@@ -51,6 +51,12 @@ if your device asks for reduced motion.
 Everyone is welcome, whether you write code, draw, know your flowers, or just found something odd on your phone.
 [CONTRIBUTING.md](CONTRIBUTING.md) explains how to start, how to add a flower, and has a list of ideas waiting for someone.
 
+## Buy me a beer
+
+Night garden is free. If it made your evening a little nicer, you can buy me a beer.
+
+[![Buy me a beer](https://img.shields.io/badge/Buy_me_a_beer-%F0%9F%8D%BA-FFDD00?style=for-the-badge)](https://buymeacoffee.com/yossipardo)
+
 ## Where things are
 
 | File | What it does |
