@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Night garden</title>
+<meta name="claude:search" content="An interactive night garden beside a moonlit pond, in three looks: Realistic, made from 3D scans of real flowers, grass and koi under a photographed dusk sky; Animated; and Painting, in oil brush strokes. Touch above the grass and a flower grows up to meet your finger; touch the water for a lily, the high sky for a star, or drag across to stir the wind. Butterflies land on the flowers, koi swim under the reflections, and petals fall. A calm, dreamy generative art toy to leave open on a screen.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1036">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="garden.css">
+</head>
+<body class="waiting">
+<canvas id="garden" tabindex="0" role="application"
+  aria-label="Night garden. Arrow keys move the light, Enter plants where it is. Hold Enter for a bigger bloom."></canvas>
+
+<header>
+  <h1>Night garden</h1>
+  <p id="hint" role="status">Touch above the grass and a flower will grow to meet your finger.</p>
+</header>
+<div id="arriving" role="progressbar" aria-label="Bringing the garden into view" hidden><i></i></div>
+<p id="said" role="status"></p>
+
+<div id="actions" role="group" aria-label="Garden controls">
+  <button id="undo" type="button" disabled>Undo</button>
+  <button id="clear" type="button" disabled>Clear</button>
+  <span id="look" role="group" aria-label="Look">
+    <button type="button" value="real" aria-pressed="true">Realistic</button><button type="button" value="live" aria-pressed="false">Animated</button><button type="button" value="painted" aria-pressed="false">Painting</button>
+  </span>
+  <button id="sound" type="button" aria-pressed="false">Sound off</button>
+</div>
+
+<div id="seeds" role="radiogroup" aria-label="Which flower to plant"></div>
+
+<details id="credits" hidden>
+  <summary>Credits</summary>
+  <p>The realistic pictures are made from 3D scans and models, bent, recoloured and lit for this garden.
+  By <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>:
+  <a href="https://sketchfab.com/3d-models/cosmos-flower-a7b24492647640ab9c0efcd58995df7f">cosmos</a>,
+  <a href="https://sketchfab.com/3d-models/pink-peony-1ce8ca97769a439aa83ee1e13fd75db7">peony</a> and
+  <a href="https://sketchfab.com/3d-models/red-tulip-651e57a3728b4208b77d6d765260d018">tulip</a> by Lassi Kaukonen;
+  <a href="https://sketchfab.com/3d-models/single-purple-delphinium-1a562cf1ab5e48358c96cfcd32993799">delphinium</a> by jeanniehuang,
+  its <a href="https://sketchfab.com/3d-models/riverbank-lupine-high-poly-14efbf5f5ef24e0ab2ce0bb16ad32a72">leaves</a> by Elena FF;
+  <a href="https://sketchfab.com/3d-models/monarch-butterfly-3a5fc9a496cb402297ffdb6700d2ab60">monarch</a> and
+  <a href="https://sketchfab.com/3d-models/tiger-swallowtail-4119ac2975e84a659f164b37025c558e">swallowtail</a> by the University Libraries at Virginia Tech;
+  <a href="https://sketchfab.com/3d-models/koi-fish-3e1b80c3653f43349252aab3b4fb1d86">koi</a> by SDPM Esare.
+  With thanks for public domain work to ffish.asia and floraZia.com (iris, water lily), Poly Haven (sky, grass, trees, stones) and NASA (the moon).</p>
+</details>
+
+<noscript><p id="noscript">The garden needs JavaScript to grow.</p></noscript>
+
+<script src="js/util.js"></script>
+<script src="js/flowers.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/land.js"></script>
+<script src="js/life.js"></script>
+<script src="js/paint.js"></script>
+<script src="js/water.js"></script>
+<script src="js/dusk.js"></script>
+<script src="js/film.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/garden.js"></script>
+<!-- last, so a slow font server never holds up the garden -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bellota+Text:wght@400;700&family=Cormorant+Upright:wght@500&display=swap">
+</body>
+</html>
